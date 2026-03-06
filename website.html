@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkullMC | Official Store</title>
+    <style>
+        :root {
+            --primary: #8e44ad;
+            --secondary: #2c3e50;
+            --dark: #0f0f0f;
+            --text: #ffffff;
+            --accent: #f1c40f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+        }
+
+        .logo h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary);
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+        }
+
+        .ip-box {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: 1px dashed var(--accent);
+            margin-top: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .about {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .rank-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .rank-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .rank-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .rank-card h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #a29bfe;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>SKULL MC</h1>
+            <p>The Ultimate Survival Experience</p>
+        </div>
+        <div class="ip-box">
+            IP: play.skullnet.fun
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="about">
+            <h2>Welcome to the Bone Yard</h2>
+            <p>SkullMC is a premier Minecraft community focused on competitive gameplay, custom enchants, and a player-driven economy. Whether you are a builder or a warrior, there is a place for you here.</p>
+        </section>
+
+        <h2 style="text-align: center; margin-bottom: 30px;">Server Ranks</h2>
+        <div class="rank-grid">
+            <div class="rank-card">
+                <h3>MASTER</h3>
+                <p>Perfect for starters. Includes basic kits and 2 homes.</p>
+                <a href="https://discord.gg/9CX3pWD9CX" class="btn">View Package</a>
+            </div>
+
+            <div class="rank-card">
+                <h3>ELITE</h3>
+                <p>Stand out from the crowd with custom particles and 5 homes.</p>
+                <a href="https://discord.gg/9CX3pWD9CX" class="btn">View Package</a>
+            </div>
+
+            <div class="rank-card">
+                <h3>GOD</h3>
+                <p>Unlock flight in spawn and massive monthly crates.</p>
+                <a href="https://discord.gg/9CX3pWD9CX" class="btn">View Package</a>
+            </div>
+
+            <div class="rank-card" style="border: 1px solid var(--primary);">
+                <h3>BOSS</h3>
+                <p>Priority queue, custom prefix, and exclusive boss kits.</p>
+                <a href="https://discord.gg/9CX3pWD9CX" class="btn">View Package</a>
+            </div>
+
+            <div class="rank-card" style="box-shadow: 0 0 15px var(--primary);">
+                <h3>CHAMPION</h3>
+                <p>The ultimate rank. All perks unlocked + Nitro rewards.</p>
+                <a href="https://discord.gg/9CX3pWD9CX" class="btn">View Package</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 SkullMC Network. Not affiliated with Mojang AB.
+    </footer>
+
+</body>
+</html>
